@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guest Recommendations | Big Fish Holiday Homes</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+      color: #222;
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 20px;
+      background: #fafafa;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+    h1 { font-size: 2.2em; margin-bottom: 0.3em; }
+    h1 em { font-style: italic; color: #1a5f7a; }
+    .intro { font-size: 1.1em; color: #444; margin-bottom: 30px; }
+    .cta {
+      display: inline-block;
+      background: #1a5f7a;
+      color: white;
+      padding: 14px 28px;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: 600;
+      margin: 20px 0;
+    }
+    .cta:hover { background: #144a60; }
+    .filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 30px 0;
+      justify-content: center;
+    }
+    .filter-btn {
+      padding: 8px 16px;
+      border: 1px solid #ccc;
+      background: white;
+      border-radius: 20px;
+      cursor: pointer;
+      font-size: 0.95em;
+    }
+    .filter-btn.active {
+      background: #1a5f7a;
+      color: white;
+      border-color: #1a5f7a;
+    }
+    .section { margin: 50px 0; }
+    h2 { font-size: 1.8em; border-bottom: 2px solid #1a5f7a; padding-bottom: 8px; }
+    h2 em { font-style: italic; }
+    .card {
+      background: white;
+      border-radius: 10px;
+      padding: 20px;
+      margin: 15px 0;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    }
+    .card h3 { margin: 0 0 8px 0; }
+    .meta { font-size: 0.9em; color: #666; margin-bottom: 10px; }
+    .tag {
+      display: inline-block;
+      background: #e8f4f8;
+      color: #1a5f7a;
+      padding: 3px 10px;
+      border-radius: 12px;
+      font-size: 0.8em;
+      margin-right: 6px;
+    }
+    footer {
+      text-align: center;
+      margin-top: 60px;
+      padding-top: 20px;
+      border-top: 1px solid #ddd;
+      font-size: 0.9em;
+      color: #666;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Guest <em>Recommendations</em></h1>
+  <p class="intro">Tips from previous guests at Big Fish Holiday Homes — places to eat, drink and explore in Belfast. Moderated for quality.</p>
+  <a class="cta" href="https://tally.so/r/1W7XZO" target="_blank">Share a Local Tip</a>
+</header>
+
+<div class="filters">
+  <button class="filter-btn active" data-filter="all">All</button>
+  <button class="filter-btn" data-filter="charles">Charles Street South</button>
+  <button class="filter-btn" data-filter="cloisters">The Cloisters</button>
+  <button class="filter-btn" data-filter="eat">Eat</button>
+  <button class="filter-btn" data-filter="drink">Drink</button>
+  <button class="filter-btn" data-filter="see">See & Do</button>
+</div>
+
+<section class="section">
+  <h2>Chris’s <em>Picks</em></h2>
+  <p>Our host’s personal recommendations — tried and tested.</p>
+
+  <div class="card" data-property="both" data-category="eat">
+    <h3>Ox</h3>
+    <div class="meta"><span class="tag">Eat</span> <span class="tag">Host Pick</span></div>
+    <p>Belfast’s flagship Michelin-starred restaurant. Stunning tasting menus using the best of Northern Irish produce. Book well in advance.</p>
+    <div class="meta">📍 10 min walk from city centre</div>
+  </div>
+
+  <div class="card" data-property="cloisters" data-category="eat">
+    <h3>Bo Tree Thai</h3>
+    <div class="meta"><span class="tag">Eat</span> <span class="tag">Host Pick</span> <span class="tag">Near The Cloisters</span></div>
+    <p>Brilliant Thai restaurant highly recommended by Chris — authentic flavours and consistently excellent.</p>
+  </div>
+
+  <div class="card" data-property="charles" data-category="drink">
+    <h3>The Crown Liquor Saloon</h3>
+    <div class="meta"><span class="tag">Drink</span> <span class="tag">Host Pick</span> <span class="tag">Charles Street South</span></div>
+    <p>A National Trust Victorian gin palace. The most photographed pub in Ireland — order a Guinness and a chowder.</p>
+    <div class="meta">📍 4 min walk from Charles Street South</div>
+  </div>
+</section>
+
+<section class="section">
+  <h2>Guest <em>Tips</em></h2>
+  <p>Recommendations from people who’ve stayed with us. New tips are added after a quick check.</p>
+
+  <div class="card" data-property="charles" data-category="drink">
+    <h3>The Crown Bar</h3>
+    <div class="meta"><span class="tag">Drink</span> <span class="tag">Charles Street South</span> — Sarah</div>
+    <p>Absolutely stunning interior. Perfect for a pint after a day exploring. The snugs are brilliant.</p>
+  </div>
+
+  <div class="card" data-property="cloisters" data-category="eat">
+    <h3>Bo Tree Thai</h3>
+    <div class="meta"><span class="tag">Eat</span> <span class="tag">The Cloisters</span> — James</div>
+    <p>Best Thai we’ve had in years. Close enough to walk and the flavours were spot on. Will definitely go back.</p>
+  </div>
+
+  <div class="card" data-property="both" data-category="see">
+    <h3>Titanic Belfast</h3>
+    <div class="meta"><span class="tag">See & Do</span> — Emma</div>
+    <p>Incredible museum. Book ahead — it gets busy. The building itself is worth seeing even if you don’t go in.</p>
+  </div>
+
+  <p style="text-align:center; margin-top:30px; color:#666;">
+    More guest tips coming soon.  
+    <a href="https://tally.so/r/1W7XZO" target="_blank">Add yours →</a>
+  </p>
+</section>
+
+<footer>
+  <p>Big Fish Holiday Homes · Belfast City Centre<br>
+  <a href="index.html">← Back to Home</a> · <a href="belfast.html">Belfast Guide</a></p>
+</footer>
+
+<script>
+  // Simple client-side filtering
+  document.querySelectorAll('.filter-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const filter = btn.dataset.filter;
+      document.querySelectorAll('.card').forEach(card => {
+        const prop = card.dataset.property;
+        const cat = card.dataset.category;
+        const show = filter === 'all' || prop === filter || cat === filter || prop === 'both';
+        card.style.display = show ? 'block' : 'none';
+      });
+    });
+  });
+</script>
+
+</body>
+</html>
